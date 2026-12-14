@@ -1,0 +1,10 @@
+.env
+venv/
+inputs/
+outputs/
+logs/
+__pycache__/
+aula/
+.DS_Store
+credentials.json
+token.json

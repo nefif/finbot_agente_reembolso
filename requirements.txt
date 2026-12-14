@@ -1,0 +1,15 @@
+pandas
+openpyxl
+python-dotenv
+loguru
+playwright
+requests
+openai
+langchain-core
+langchain-openai
+pydantic
+python-docx>=1.1
+pypdf
+fastembed
+rank-bm25
+matplotlib
